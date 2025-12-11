@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Web - Salud</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #119cc7, #b0e2ff);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 2em;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-weight: 300;
+            margin: 10px 0 0;
+        }
+
+        section {
+            background-color: #ffffffdd;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            margin: 10px 0;
+            width: 90%;
+            max-width: 500px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        h2 {
+            font-size: 1.5em;
+            color: #119cc7;
+            border-bottom: 2px solid #b0e2ff;
+            padding-bottom: 5px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin: 15px 0 5px;
+        }
+
+        input[type="text"], input[type="number"], input[type="radio"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="text"]:focus, input[type="number"]:focus {
+            border-color: #119cc7;
+            outline: none;
+            box-shadow: 0 0 5px rgba(17, 156, 199, 0.3);
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #0095f6, #007bbf);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 0 10px;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #007bbf, #005f99);
+            transform: translateY(-3px);
+        }
+
+        footer {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        footer h3 {
+            color: #119cc7;
+            font-weight: 700;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        footer li {
+            font-weight: 500;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Haciendo de tu salud la mejor inversión</h1>
+        <p>Donde la calidad médica se encuentra con la atención personalizada</p>
+    </header>
+
+    <section id="personal-data">
+        <h2>Datos Personales</h2>
+        <form id="personalDataForm">
+            <label for="apellido-paterno">Apellido Paterno:</label>
+            <input type="text" id="apellido-paterno" name="apellido-paterno" required>
+
+            <label for="apellido-materno">Apellido Materno:</label>
+            <input type="text" id="apellido-materno" name="apellido-materno" required>
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad" required>
+
+            <label>Género:</label>
+            <input type="radio" id="masculino" name="genero" value="masculino" required>
+            <label for="masculino">Masculino</label>
+            <input type="radio" id="femenino" name="genero" value="femenino" required>
+            <label for="femenino">Femenino</label>
+
+            <label for="telefono">Número Telefónico:</label>
+            <input type="text" id="telefono" name="telefono" required>
+        </form>
+    </section>
+
+    <section id="address-data">
+        <h2>Datos del Domicilio</h2>
+        <form id="addressDataForm">
+            <label for="calle">Calle:</label>
+            <input type="text" id="calle" name="calle" required>
+
+            <label for="colonia">Colonia:</label>
+            <input type="text" id="colonia" name="colonia" required>
+
+            <label for="casa">No. de casa:</label>
+            <input type="text" id="casa" name="casa" required>
+
+            <label for="codigo-postal">Código Postal:</label>
+            <input type="text" id="codigo-postal" name="codigo-postal" required>
+
+            <label for="referencia">Referencia:</label>
+            <input type="text" id="referencia" name="referencia" required>
+        </form>
+    </section>
+
+    <section id="consulta-data">
+        <h2>Datos de la Consulta</h2>
+        <form id="consultaDataForm">
+            <label for="diagnostico">Diagnóstico:</label>
+            <input type="text" id="diagnostico" name="diagnostico" required>
+
+            <label for="altura">Altura:</label>
+            <input type="text" id="altura" name="altura" required>
+
+            <label for="presion">Presión:</label>
+            <input type="text" id="presion" name="presion" required>
+
+            <label for="peso">Peso:</label>
+            <input type="text" id="peso" name="peso" required>
+
+            <label for="glucosa">Glucosa:</label>
+            <input type="text" id="glucosa" name="glucosa" required>
+        </form>
+    </section>
+
+    <div class="button-container">
+        <button type="button" id="saveAllData">Guardar Todos los Datos</button>
+        <button type="button" id="viewSavedData">Ver Datos Guardados</button>
+    </div>
+
+    <footer>
+        <h3>Desarrolladores</h3>
+        <ul>
+            <li>Ortiz Morales Jessica</li>
+            <li>Rita Gómez Miguel Angel</li>
+            <li>Aguilar Cervantes Milagros</li>
+            <li>Guzmán Pérez Jennifer Herendira</li>
+            <li>Martinez Cid Arturo</li>
+        </ul>
+    </footer>
+
+    <script>
+        document.getElementById('saveAllData').addEventListener('click', function() {
+            const personalData = {
+                apellidoPaterno: document.getElementById('apellido-paterno').value,
+                apellidoMaterno: document.getElementById('apellido-materno').value,
+                nombre: document.getElementById('nombre').value,
+                edad: document.getElementById('edad').value,
+                genero: document.querySelector('input[name="genero"]:checked').value,
+                telefono: document.getElementById('telefono').value
+            };
+
+            const addressData = {
+                calle: document.getElementById('calle').value,
+                colonia: document.getElementById('colonia').value,
+                casa: document.getElementById('casa').value,
+                codigoPostal: document.getElementById('codigo-postal').value,
+                referencia: document.getElementById('referencia').value
+            };
+
+            const consultaData = {
+                diagnostico: document.getElementById('diagnostico').value,
+                altura: document.getElementById('altura').value,
+                presion: document.getElementById('presion').value,
+                peso: document.getElementById('peso').value,
+                glucosa: document.getElementById('glucosa').value
+            };
+
+            localStorage.setItem('personalData', JSON.stringify(personalData));
+            localStorage.setItem('addressData', JSON.stringify(addressData));
+            localStorage.setItem('consultaData', JSON.stringify(consultaData));
+
+            alert('Todos los datos guardados exitosamente.');
+        });
+
+        document.getElementById('viewSavedData').addEventListener('click', function() {
+            window.location.href = 'datos.html';
+        });
+    </script>
+</body>
+</html>
